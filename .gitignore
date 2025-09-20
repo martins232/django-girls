@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+
+# Ignore database if using SQLite
+db.sqlite3
+
+# IDE/editor stuff
+.vscode/
+.idea/
+*.swp
